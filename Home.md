@@ -12,7 +12,7 @@ Nimzo lets you define zones relative to the output on your workspace, and window
 
 Here's a simple screenshot with two outputs:
 
-<img width="2560" height="2521" alt="nimzo_zones_example" src="https://github.com/user-attachments/assets/3a64988f-1024-443e-8a3c-ad2636002dc0" />
+<a href="https://github.com/user-attachments/assets/3a64988f-1024-443e-8a3c-ad2636002dc0"><img width="640" height="630" alt="nimzo_zones_example" src="https://github.com/user-attachments/assets/3a64988f-1024-443e-8a3c-ad2636002dc0" /></a>
 
 ## Security Features
 
